@@ -1,0 +1,18 @@
+{
+  "family": "gradient boosting",
+  "params": {
+    "subsample": 0.8,
+    "reg_lambda": 0.1,
+    "min_child_weight": 1,
+    "max_depth": 3,
+    "learning_rate": 0.01,
+    "colsample_bytree": 0.7
+  },
+  "seed": 0,
+  "library": "xgboost.XGBClassifier",
+  "validation_macro_f1_seed0": 0.943163574102161,
+  "validation_macro_f1_mean_5_seeds": 0.9426027255045216,
+  "selection_rule": "highest mean validation macro-F1 over 5 seeds of each family's best random-search configuration",
+  "frozen_at": "2026-10-13 13:50:40",
+  "n_rounds": 1647
+}
